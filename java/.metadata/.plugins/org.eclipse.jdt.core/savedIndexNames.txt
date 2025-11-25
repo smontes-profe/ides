@@ -1,0 +1,20 @@
+INDEX VERSION 1.134+C:\xampp\htdocs\classtests\classtests\ides\java\.metadata\.plugins\org.eclipse.jdt.core
+3571308857.index
+21410095.index
+2183910343.index
+3133299227.index
+741030527.index
+2981303590.index
+833362156.index
+3541315411.index
+402743295.index
+2300492772.index
+1943059516.index
+1865797976.index
+3661190101.index
+1656413063.index
+4075122687.index
+351030934.index
+2349322310.index
+2242078228.index
+3039681631.index
